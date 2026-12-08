@@ -59,4 +59,187 @@
       "resumo": "A vírgula atende à sintaxe, não a pausas de respiração. Não se separa sujeito de verbo nem verbo de complementos diretos. Use vírgula em vocativo, aposto explicativo, adjuntos adverbiais deslocados e enumerações."
     }
   ]
+}{
+      "id": 5,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 1)",
+      "enunciado": "Em uma campanha institucional com a foto de um servidor organizando pastas digitais e o título 'Agilidade que transforma o atendimento', a combinação entre imagem e texto verbal caracteriza, respectivamente:",
+      "alternativas": [
+        "A) Texto não verbal e texto literário.",
+        "B) Texto verbal e texto não verbal.",
+        "C) Linguagem mista (verbal e não verbal) e finalidade não literária/informativa.",
+        "D) Linguagem figurada exclusiva e finalidade literária/ficcional."
+      ],
+      "correta": 2,
+      "comentario": "Correta: C. Há integração de elementos visuais (não verbais) e palavras (verbais), com objetivo prático/institucional (não literário)."
+    },
+    {
+      "id": 6,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 2)",
+      "enunciado": "Considere o trecho: 'Embora a digitalização tenha reduzido o tempo de tramitação inicial, a conferência documental ainda exige atenção redobrada'. É uma inferência coerente a partir do trecho:",
+      "alternativas": [
+        "A) A digitalização eliminou totalmente os erros na conferência de documentos.",
+        "B) A rapidez da etapa inicial não dispensa o cuidado técnico na verificação dos dados.",
+        "C) A conferência documental passou a ser feita sem nenhuma intervenção humana.",
+        "D) O tempo total do processo aumentou após a adoção do meio digital."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. O trecho mostra ganho de tempo na tramitação inicial, mas ressalva ('ainda exige') que a conferência demanda cuidado. As demais alternativas extrapolam ou contrariam o texto."
+    },
+    {
+      "id": 7,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 3)",
+      "enunciado": "Na frase 'A adoção precipitada de sistemas sem treinamento prévio costuma gerar gargalos evitáveis na rotina das unidades', identifica-se o ponto de vista do autor ao:",
+      "alternativas": [
+        "A) Defender que treinamentos são desnecessários quando há novos sistemas.",
+        "B) Apontar que a falta de preparo prévio traz problemas que poderiam ser evitados.",
+        "C) Afirmar que os gargalos ocorrem exclusivamente por culpa dos usuários.",
+        "D) Sugerir o abandono definitivo de ferramentas digitais."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. Expressões como 'precipitada' e 'gargalos evitáveis' revelam a avaliação crítica do autor sobre a implantação sem treinamento prévio."
+    },
+    {
+      "id": 8,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 4)",
+      "enunciado": "Em 'Os prazos foram ampliados; todavia, a entrega eletrônica permanece obrigatória', o conectivo 'todavia' estabelece relação de:",
+      "alternativas": [
+        "A) Causa e consequência.",
+        "B) Finalidade.",
+        "C) Oposição / ressalva.",
+        "D) Conclusão."
+      ],
+      "correta": 2,
+      "comentario": "Correta: C. 'Todavia' é conjunção coordenativa adversativa, indicando contraste ou ressalva em relação à ideia anterior."
+    },
+    {
+      "id": 9,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 5)",
+      "enunciado": "No contexto de uma repartição pública, na frase 'O chefe determinou que o despacho fosse cumprido com urgência', a palavra 'despacho' significa:",
+      "alternativas": [
+        "A) Envio de mercadoria por transportadora rodoviária.",
+        "B) Decisão ou determinação proferida em processo/expediente administrativo ou judicial.",
+        "C) Sala reservada para reuniões externas.",
+        "D) Atraso injustificado na publicação de edital."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. A significação contextual exige observar o ambiente jurídico-administrativo do enunciado, no qual 'despacho' designa ato decisório/ordenatório no processo."
+    },
+    {
+      "id": 10,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 6)",
+      "enunciado": "Assinale a alternativa em que o par apresenta palavras de sentido oposto (antônimos) adequadas a um contexto formal:",
+      "alternativas": [
+        "A) Moroso / lento.",
+        "B) Imparcial / parcial.",
+        "C) Célere / rápido.",
+        "D) Sigiloso / reservado."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. 'Imparcial' (isento, sem tomar partido) e 'parcial' (que favorece um lado) são antônimos. As outras opções trazem palavras de sentido próximo (sinônimos no contexto)."
+    },
+    {
+      "id": 11,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 7)",
+      "enunciado": "Há emprego de palavra em sentido figurado (conotativo) em:",
+      "alternativas": [
+        "A) O servidor arquivou o relatório em formato PDF.",
+        "B) A certidão foi emitida às 14 horas do dia útil.",
+        "C) A pilha de processos engoliu a mesa de trabalho durante a semana.",
+        "D) O edital foi publicado no Diário da Justiça Eletrônico."
+      ],
+      "correta": 2,
+      "comentario": "Correta: C. 'Engoliu' é usado metaforicamente (sentido figurado) para expressar o grande volume de processos ocupando o espaço da mesa."
+    },
+    {
+      "id": 12,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 8)",
+      "enunciado": "Na oração 'A equipe trabalhou silenciosamente durante toda a manhã', as palavras destacadas ('silenciosamente' e 'durante') classificam-se, respectivamente, como:",
+      "alternativas": [
+        "A) Adjetivo e pronome.",
+        "B) Advérbio de modo e preposição.",
+        "C) Substantivo e conjunção.",
+        "D) Advérbio de tempo e numeral."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. 'Silenciosamente' modifica o verbo 'trabalhou' indicando modo (advérbio), e 'durante' liga termos estabelecendo relação de tempo/duração (preposição)."
+    },
+    {
+      "id": 13,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 9)",
+      "enunciado": "Assinale a alternativa que apresenta concordância verbal e nominal de acordo com a norma culta:",
+      "alternativas": [
+        "A) Haviam muitos documentos pendentes na secretaria.",
+        "B) Fazem dois anos que o sistema entrou em operação.",
+        "C) É proibida a entrada de pessoas sem identificação.",
+        "D) Segue anexo as cópias solicitadas pelo setor."
+      ],
+      "correta": 2,
+      "comentario": "Correta: C. 'Entrada' vem acompanhada do artigo definido 'a', logo 'é proibida' concorda em gênero e número. Em A, 'haver' (= existir) é impessoal (fica 'Há'); em B, 'fazer' de tempo decorrido é impessoal ('Faz'); em D, 'anexo' concorda com 'as cópias' ('seguem anexas')."
+    },
+    {
+      "id": 14,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 10)",
+      "enunciado": "De acordo com a regência verbal na norma-padrão, assinale a frase correta:",
+      "alternativas": [
+        "A) O escrevente assistiu o treinamento online pela manhã.",
+        "B) Todos obedeceram o novo fluxo de atendimento.",
+        "C) A medida visa o aperfeiçoamento da prestação jurisdicional.",
+        "D) A nova rotina implicará maior agilidade nos atos."
+      ],
+      "correta": 3,
+      "comentario": "Correta: D. 'Implicar' no sentido de acarretar é transitivo direto (sem preposição). 'Assistir' (= presenciar) pede 'a' ('assistiu ao treinamento'); 'obedecer' pede 'a' ('obedeceram ao'); 'visar' (= objetivar) pede 'a' ('visa ao')."
+    },
+    {
+      "id": 15,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 11)",
+      "enunciado": "Assinale a alternativa em que a colocação pronominal atende à norma culta:",
+      "alternativas": [
+        "A) Me entregue o comprovante assim que possível.",
+        "B) Não se enviaram os relatórios no prazo estipulado.",
+        "C) Quem informou-lhe sobre a mudança de sala?",
+        "D) Amanhã comunicaremos-lhes o resultado final."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. A palavra negativa 'Não' é fator de próclise, tornando 'Não se enviaram' adequado. Em A não se inicia frase com pronome oblíquo átono; em C o pronome interrogativo 'Quem' atrai próclise; em D não ocorre ênclise em futuro do presente sem regra específica (seria 'comunicaremos-lhes' apenas em contextos específicos, sendo preferível a próclise quando há atrativo ou a forma adequada ao tempo verbal)."
+    },
+    {
+      "id": 16,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 12)",
+      "enunciado": "Assinale a alternativa em que NÃO ocorre crase:",
+      "alternativas": [
+        "A) A servidora dirigiu-se à seção de protocolo.",
+        "B) O aviso foi afixado às 8 horas.",
+        "C) O diretor voltou a falar sobre o cronograma.",
+        "D) A intimação foi enviada àquela requerente."
+      ],
+      "correta": 2,
+      "comentario": "Correta: C. Não ocorre crase antes de verbo ('falar'). Em A há fusão com 'a' feminino ('à seção'); em B há locução adverbial feminina de hora ('às 8 horas'); em D há fusão com o pronome demonstrativo 'aquela' ('àquela')."
+    },
+    {
+      "id": 17,
+      "bloco": "BLOCO I",
+      "materia": "Língua Portuguesa (Tópico 13)",
+      "enunciado": "Assinale a alternativa em que a pontuação está empregada corretamente:",
+      "alternativas": [
+        "A) Os servidores da unidade, entregaram os processos no prazo.",
+        "B) Caro colega, revise os dados antes de assinar.",
+        "C) O juiz deferiu, o pedido de vista dos autos.",
+        "D) A publicação ocorreu ontem, mas, a intimação saiu hoje."
+      ],
+      "correta": 1,
+      "comentario": "Correta: B. O vocativo ('Caro colega') deve ser separado por vírgula. Em A separa-se indevidamente o sujeito do verbo; em C separa-se o verbo do objeto direto; em D há excesso de vírgulas isolando 'mas'."
+    }
+  ]
 }
