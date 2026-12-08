@@ -1,245 +1,131 @@
 {
-  "versao": "1.1",
+  "versao": "1.0",
   "materias": [
-   {
-  "bloco": "BLOCO I",
-  "titulo": "Língua Portuguesa - Base Completa (13 Tópicos)",
-  "qtdQuestoes": 16,
-  "topicos": [
     {
-      "nome": "1. Análise, compreensão e interpretação de textos verbais, não verbais, literários e não literários",
-      "resumo": "Compreensão = o que está explícito no texto (sem extrapolar). Interpretação = sentido global e deduções apoiadas no texto. Textos verbais usam palavras; não verbais usam imagens/gráficos/charges; mistos combinam ambos. Literários têm foco estético/expressivo; não literários priorizam informação e clareza."
+      "bloco": "BLOCO I",
+      "titulo": "Língua Portuguesa",
+      "qtdQuestoes": 16,
+      "topicos": [
+        {
+          "nome": "1 a 7. Interpretação, Coesão e Semântica",
+          "resumo": "Foco da VUNESP: identificar informações literais vs. inferências, ponto de vista do autor, conectivos (conjunções coordenativas e subordinativas) e sentido próprio (denotação) vs. figurado (conotação)."
+        },
+        {
+          "nome": "8 a 13. Gramática: Concordância, Regência, Crase e Pontuação",
+          "resumo": "Atenção redobrada à crase facultativa (antes de pronome possessivo feminino, nome próprio feminino e após 'até'), colocação pronominal (próclise obrigatória com palavras negativas, advérbios e pronomes relativos) e vírgula proibida entre sujeito e verbo."
+        }
+      ]
     },
     {
-      "nome": "2. Informações literais e inferências possíveis",
-      "resumo": "Informação literal é o dado expresso diretamente no texto. Inferência é a conclusão lógica tirada a partir de pistas textuais — desconfie de alternativas que inventam fatos ou distorcem relações de causa e efeito."
+      "bloco": "BLOCO II",
+      "titulo": "Direito Penal e Processual Penal",
+      "qtdQuestoes": 30,
+      "topicos": [
+        {
+          "nome": "Direito Penal (Arts. 293 a 359 CP)",
+          "resumo": "Crimes contra a Fé Pública (Falsidade documental, art. 297-299) e Crimes contra a Administração Pública: Peculato (art. 312), Concussão (exigir - art. 316), Corrupção Passiva (solicitar/receber - art. 317) e Prevaricação (satisfazer interesse pessoal - art. 319)."
+        },
+        {
+          "nome": "Direito Processual Penal e Lei 9.099/95",
+          "resumo": "Sujeitos do processo (juiz, MP, acusado, defensor), Citações e Intimações (arts. 351-372), Procedimento Comum e Sumário, Recursos (RESE e Apelação) e Juizados Especiais Criminais (infrações de menor potencial ofensivo: pena máxima até 2 anos)."
+        }
+      ]
     },
     {
-      "nome": "3. Ponto de vista do autor",
-      "resumo": "Representa a posição, avaliação ou tese do autor diante do tema. Observe marcas avaliativas (adjetivos, advérbios, verbos) e diferencie a opinião do autor da fala de personagens, entrevistados ou trechos citados."
+      "bloco": "BLOCO II",
+      "titulo": "Direito Processual Civil, Constitucional, Adm. e Normas",
+      "qtdQuestoes": 30,
+      "topicos": [
+        {
+          "nome": "Processo Civil (CPC e Juizados)",
+          "resumo": "Impedimento (art. 144 - objetivo) e Suspeição (art. 145 - subjetivo), Auxiliares da Justiça, Prazos (dias úteis), Tutelas Provisórias (urgência e evidência), Recursos (arts. 994-1026), Lei 9.099/95 (arts. 3º-19) e Juizados da Fazenda Pública (Lei 12.153/09)."
+        },
+        {
+          "nome": "Constitucional e Administrativo",
+          "resumo": "CF/88: Direitos e Garantias Fundamentais (art. 5º ao 13), Administração Pública (art. 37-41) e Poder Judiciário (art. 92). Estatuto SP (Lei 10.261/68): provimento, vacância, deveres, proibições e penalidades. Improbidade (Lei 8.429/92): exige dolo específico."
+        },
+        {
+          "nome": "Legislação Interna e Normas da Corregedoria",
+          "resumo": "Resolução TJSP 850/2021 (Teletrabalho), Resolução TJSP 963/2025 (Governança e uso do sistema eproc no TJSP), LC 1.111/2010 (Plano de Carreiras), Regimento Interno e Normas da Corregedoria (Tomo I - Capítulos II, III e XI)."
+        }
+      ]
     },
     {
-      "nome": "4. Estruturação do texto: relações entre ideias; recursos de coesão",
-      "resumo": "Relações lógico-discursivas envolvem causa, consequência, oposição/contraste, concessão, finalidade, condição e conclusão. A coesão conecta partes do texto por substituição/referência (pronomes, sinônimos, elipse) e por conectivos (conjunções, locuções)."
-    },
-    {
-      "nome": "5. Significação contextual de palavras e expressões",
-      "resumo": "O sentido de uma palavra se define pelo contexto em que ela ocorre. Para acertar na VUNESP, teste a substituição da palavra ou expressão no trecho verificando se o sentido geral e o nível de formalidade se mantêm."
-    },
-    {
-      "nome": "6. Sinônimos e antônimos",
-      "resumo": "Sinônimos aproximam sentidos, mas exigem atenção ao contexto e ao registro (formal/informal). Antônimos expressam ideias opostas, formadas por palavras distintas ou pelo acréscimo de prefixos de negação/oposição."
-    },
-    {
-      "nome": "7. Sentido próprio e figurado das palavras",
-      "resumo": "Sentido próprio (denotativo) é literal e objetivo. Sentido figurado (conotativo) é metafórico ou simbólico, muito presente em crônicas, títulos, ironias e expressões idiomáticas."
-    },
-    {
-      "nome": "8. Classes de palavras: emprego e sentido nas relações",
-      "resumo": "Substantivo nomeia; adjetivo qualifica; artigo define/indefine; numeral quantifica/ordena; pronome substitui/acompanha e faz referência; verbo indica ação, estado ou fenômeno e flexiona em tempo, modo, voz e pessoa; advérbio modifica verbo/adjetivo/advérbio com circunstâncias; preposição e conjunção conectam termos e orações estabelecendo relações de sentido."
-    },
-    {
-      "nome": "9. Concordância verbal e nominal",
-      "resumo": "Concordância verbal: verbo concorda com o núcleo do sujeito. Atenção a haver (= existir, impessoal, singular), fazer (= tempo, impessoal, singular), sujeito composto e expressões partitivas. Concordância nominal: modificadores concordam em gênero e número com o núcleo nominal; é proibido/necessário/bom varia quando há determinante (artigo/pronome)."
-    },
-    {
-      "nome": "10. Regência verbal e nominal",
-      "resumo": "Regência é a relação de dependência com ou sem preposição exigida por verbos ou nomes. Destaques: assistir (= ver pede 'a'; = ajudar é direto), visar (= objetivar pede 'a'), preferir (pede 'a', sem 'do que'), obedecer (pede 'a'), implicar (= acarretar é direto)."
-    },
-    {
-      "nome": "11. Colocação pronominal",
-      "resumo": "Posição do pronome oblíquo átono: próclise (antes do verbo), ênclise (depois do verbo) e mesóclise (no meio do verbo, no futuro sem palavra atrativa). Palavras negativas, advérbios sem pausa, pronomes relativos, indefinidos e interrogativos atraem próclise. Evite iniciar oração com pronome oblíquo átono."
-    },
-    {
-      "nome": "12. Crase",
-      "resumo": "Fusão da preposição 'a' com o artigo 'a' (ou 'a' demonstrativo / início de 'aquele, aquela, aquilo'). Teste trocando por palavra masculina: se virar 'ao', há crase. Não ocorre antes de palavra masculina, verbo, artigo indefinido ou em expressões repetidas sem crase ('face a face', 'dia a dia')."
-    },
-    {
-      "nome": "13. Pontuação",
-      "resumo": "A vírgula atende à sintaxe, não a pausas de respiração. Não se separa sujeito de verbo nem verbo de complementos diretos. Use vírgula em vocativo, aposto explicativo, adjuntos adverbiais deslocados e enumerações."
+      "bloco": "BLOCO III",
+      "titulo": "Atualidades, Matemática, Informática e RLM",
+      "qtdQuestoes": 24,
+      "topicos": [
+        {
+          "nome": "Atualidades (04) e Estatuto PcD",
+          "resumo": "Fatos políticos, econômicos, sociais e culturais a partir do 1º semestre de 2026 + Lei 13.146/2015 (Estatuto da Pessoa com Deficiência: arts. 1º ao 13 e 34 ao 38 - direito ao trabalho e habilitação)."
+        },
+        {
+          "nome": "Matemática (04) e Raciocínio Lógico (07)",
+          "resumo": "Matemática: Razão/proporção, porcentagem, regra de três, juros simples, equações de 1º/2º grau e geometria básica. RLM: Equivalências lógicas, negações (Leis de De Morgan), diagramas lógicos e sequências."
+        },
+        {
+          "nome": "Informática (09 questões)",
+          "resumo": "Windows 10+, Microsoft 365 (Word, Excel - fórmulas e macros, Teams, OneDrive), Navegação Internet e Correio Eletrônico."
+        }
+      ]
     }
-  ]
-}{
-      "id": 5,
+  ],
+  "questoes": [
+    {
+      "id": 1,
       "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 1)",
-      "enunciado": "Em uma campanha institucional com a foto de um servidor organizando pastas digitais e o título 'Agilidade que transforma o atendimento', a combinação entre imagem e texto verbal caracteriza, respectivamente:",
+      "materia": "Língua Portuguesa",
+      "enunciado": "Assinale a alternativa em que o sinal indicativo de crase está empregado de acordo com a norma-padrão.",
       "alternativas": [
-        "A) Texto não verbal e texto literário.",
-        "B) Texto verbal e texto não verbal.",
-        "C) Linguagem mista (verbal e não verbal) e finalidade não literária/informativa.",
-        "D) Linguagem figurada exclusiva e finalidade literária/ficcional."
+        "A) O escrevente entregou o processo à Vossa Excelência.",
+        "B) O atendimento ao público começa à partir das 9 horas.",
+        "C) Os autos foram encaminhados à juíza titular da vara.",
+        "D) O servidor referiu-se àquele documento que estava sobre à mesa."
       ],
       "correta": 2,
-      "comentario": "Correta: C. Há integração de elementos visuais (não verbais) e palavras (verbais), com objetivo prático/institucional (não literário)."
+      "comentario": "Correta: C. Quem encaminha, encaminha algo 'a' alguém (preposição) + artigo definido feminino 'a' antes de 'juíza' = crase obrigatória. Em A não ocorre antes de pronome de tratamento; em B não ocorre antes de verbo ('partir'); em D não ocorre crase em 'sobre a mesa'."
     },
     {
-      "id": 6,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 2)",
-      "enunciado": "Considere o trecho: 'Embora a digitalização tenha reduzido o tempo de tramitação inicial, a conferência documental ainda exige atenção redobrada'. É uma inferência coerente a partir do trecho:",
+      "id": 2,
+      "bloco": "BLOCO II",
+      "materia": "Direito Penal",
+      "enunciado": "O funcionário público que exige, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, pratica o crime de:",
       "alternativas": [
-        "A) A digitalização eliminou totalmente os erros na conferência de documentos.",
-        "B) A rapidez da etapa inicial não dispensa o cuidado técnico na verificação dos dados.",
-        "C) A conferência documental passou a ser feita sem nenhuma intervenção humana.",
-        "D) O tempo total do processo aumentou após a adoção do meio digital."
+        "A) Corrupção passiva.",
+        "B) Concussão.",
+        "C) Peculato.",
+        "D) Prevaricação."
       ],
       "correta": 1,
-      "comentario": "Correta: B. O trecho mostra ganho de tempo na tramitação inicial, mas ressalva ('ainda exige') que a conferência demanda cuidado. As demais alternativas extrapolam ou contrariam o texto."
+      "comentario": "Correta: B. O verbo nuclear do crime de Concussão (art. 316 do CP) é 'EXIGIR'. Na Corrupção Passiva (art. 317) os verbos são 'solicitar, receber ou aceitar promessa'."
     },
     {
-      "id": 7,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 3)",
-      "enunciado": "Na frase 'A adoção precipitada de sistemas sem treinamento prévio costuma gerar gargalos evitáveis na rotina das unidades', identifica-se o ponto de vista do autor ao:",
+      "id": 3,
+      "bloco": "BLOCO II",
+      "materia": "Legislação Interna (Res. 963/2025)",
+      "enunciado": "De acordo com o edital do TJSP, a Resolução TJSP nº 963/2025 dispõe especificamente sobre:",
       "alternativas": [
-        "A) Defender que treinamentos são desnecessários quando há novos sistemas.",
-        "B) Apontar que a falta de preparo prévio traz problemas que poderiam ser evitados.",
-        "C) Afirmar que os gargalos ocorrem exclusivamente por culpa dos usuários.",
-        "D) Sugerir o abandono definitivo de ferramentas digitais."
-      ],
-      "correta": 1,
-      "comentario": "Correta: B. Expressões como 'precipitada' e 'gargalos evitáveis' revelam a avaliação crítica do autor sobre a implantação sem treinamento prévio."
-    },
-    {
-      "id": 8,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 4)",
-      "enunciado": "Em 'Os prazos foram ampliados; todavia, a entrega eletrônica permanece obrigatória', o conectivo 'todavia' estabelece relação de:",
-      "alternativas": [
-        "A) Causa e consequência.",
-        "B) Finalidade.",
-        "C) Oposição / ressalva.",
-        "D) Conclusão."
+        "A) A regulamentação do teletrabalho no âmbito do TJSP.",
+        "B) O Plano de Cargos e Carreiras dos servidores do TJSP.",
+        "C) A governança e utilização do sistema eproc nas unidades do Poder Judiciário do Estado de São Paulo.",
+        "D) O auxílio-alimentação e auxílio-saúde dos escreventes técnicos judiciários."
       ],
       "correta": 2,
-      "comentario": "Correta: C. 'Todavia' é conjunção coordenativa adversativa, indicando contraste ou ressalva em relação à ideia anterior."
+      "comentario": "Correta: C. Conforme o item 6.2 do Bloco II, a Resolução TJSP nº 963/2025 trata da governança e utilização do sistema eproc nas unidades do TJSP (enquanto o teletrabalho é regulado pela Res. 850/2021)."
     },
     {
-      "id": 9,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 5)",
-      "enunciado": "No contexto de uma repartição pública, na frase 'O chefe determinou que o despacho fosse cumprido com urgência', a palavra 'despacho' significa:",
+      "id": 4,
+      "bloco": "BLOCO III",
+      "materia": "Raciocínio Lógico",
+      "enunciado": "A negação lógica da proposição 'Todo escrevente é organizado e alguns processos são urgentes' é:",
       "alternativas": [
-        "A) Envio de mercadoria por transportadora rodoviária.",
-        "B) Decisão ou determinação proferida em processo/expediente administrativo ou judicial.",
-        "C) Sala reservada para reuniões externas.",
-        "D) Atraso injustificado na publicação de edital."
+        "A) Nenhum escrevente é organizado ou nenhum processo é urgente.",
+        "B) Algum escrevente não é organizado ou nenhum processo é urgente.",
+        "C) Algum escrevente não é organizado e nenhum processo é urgente.",
+        "D) Todo escrevente não é organizado ou algum processo não é urgente."
       ],
       "correta": 1,
-      "comentario": "Correta: B. A significação contextual exige observar o ambiente jurídico-administrativo do enunciado, no qual 'despacho' designa ato decisório/ordenatório no processo."
-    },
-    {
-      "id": 10,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 6)",
-      "enunciado": "Assinale a alternativa em que o par apresenta palavras de sentido oposto (antônimos) adequadas a um contexto formal:",
-      "alternativas": [
-        "A) Moroso / lento.",
-        "B) Imparcial / parcial.",
-        "C) Célere / rápido.",
-        "D) Sigiloso / reservado."
-      ],
-      "correta": 1,
-      "comentario": "Correta: B. 'Imparcial' (isento, sem tomar partido) e 'parcial' (que favorece um lado) são antônimos. As outras opções trazem palavras de sentido próximo (sinônimos no contexto)."
-    },
-    {
-      "id": 11,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 7)",
-      "enunciado": "Há emprego de palavra em sentido figurado (conotativo) em:",
-      "alternativas": [
-        "A) O servidor arquivou o relatório em formato PDF.",
-        "B) A certidão foi emitida às 14 horas do dia útil.",
-        "C) A pilha de processos engoliu a mesa de trabalho durante a semana.",
-        "D) O edital foi publicado no Diário da Justiça Eletrônico."
-      ],
-      "correta": 2,
-      "comentario": "Correta: C. 'Engoliu' é usado metaforicamente (sentido figurado) para expressar o grande volume de processos ocupando o espaço da mesa."
-    },
-    {
-      "id": 12,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 8)",
-      "enunciado": "Na oração 'A equipe trabalhou silenciosamente durante toda a manhã', as palavras destacadas ('silenciosamente' e 'durante') classificam-se, respectivamente, como:",
-      "alternativas": [
-        "A) Adjetivo e pronome.",
-        "B) Advérbio de modo e preposição.",
-        "C) Substantivo e conjunção.",
-        "D) Advérbio de tempo e numeral."
-      ],
-      "correta": 1,
-      "comentario": "Correta: B. 'Silenciosamente' modifica o verbo 'trabalhou' indicando modo (advérbio), e 'durante' liga termos estabelecendo relação de tempo/duração (preposição)."
-    },
-    {
-      "id": 13,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 9)",
-      "enunciado": "Assinale a alternativa que apresenta concordância verbal e nominal de acordo com a norma culta:",
-      "alternativas": [
-        "A) Haviam muitos documentos pendentes na secretaria.",
-        "B) Fazem dois anos que o sistema entrou em operação.",
-        "C) É proibida a entrada de pessoas sem identificação.",
-        "D) Segue anexo as cópias solicitadas pelo setor."
-      ],
-      "correta": 2,
-      "comentario": "Correta: C. 'Entrada' vem acompanhada do artigo definido 'a', logo 'é proibida' concorda em gênero e número. Em A, 'haver' (= existir) é impessoal (fica 'Há'); em B, 'fazer' de tempo decorrido é impessoal ('Faz'); em D, 'anexo' concorda com 'as cópias' ('seguem anexas')."
-    },
-    {
-      "id": 14,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 10)",
-      "enunciado": "De acordo com a regência verbal na norma-padrão, assinale a frase correta:",
-      "alternativas": [
-        "A) O escrevente assistiu o treinamento online pela manhã.",
-        "B) Todos obedeceram o novo fluxo de atendimento.",
-        "C) A medida visa o aperfeiçoamento da prestação jurisdicional.",
-        "D) A nova rotina implicará maior agilidade nos atos."
-      ],
-      "correta": 3,
-      "comentario": "Correta: D. 'Implicar' no sentido de acarretar é transitivo direto (sem preposição). 'Assistir' (= presenciar) pede 'a' ('assistiu ao treinamento'); 'obedecer' pede 'a' ('obedeceram ao'); 'visar' (= objetivar) pede 'a' ('visa ao')."
-    },
-    {
-      "id": 15,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 11)",
-      "enunciado": "Assinale a alternativa em que a colocação pronominal atende à norma culta:",
-      "alternativas": [
-        "A) Me entregue o comprovante assim que possível.",
-        "B) Não se enviaram os relatórios no prazo estipulado.",
-        "C) Quem informou-lhe sobre a mudança de sala?",
-        "D) Amanhã comunicaremos-lhes o resultado final."
-      ],
-      "correta": 1,
-      "comentario": "Correta: B. A palavra negativa 'Não' é fator de próclise, tornando 'Não se enviaram' adequado. Em A não se inicia frase com pronome oblíquo átono; em C o pronome interrogativo 'Quem' atrai próclise; em D não ocorre ênclise em futuro do presente sem regra específica (seria 'comunicaremos-lhes' apenas em contextos específicos, sendo preferível a próclise quando há atrativo ou a forma adequada ao tempo verbal)."
-    },
-    {
-      "id": 16,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 12)",
-      "enunciado": "Assinale a alternativa em que NÃO ocorre crase:",
-      "alternativas": [
-        "A) A servidora dirigiu-se à seção de protocolo.",
-        "B) O aviso foi afixado às 8 horas.",
-        "C) O diretor voltou a falar sobre o cronograma.",
-        "D) A intimação foi enviada àquela requerente."
-      ],
-      "correta": 2,
-      "comentario": "Correta: C. Não ocorre crase antes de verbo ('falar'). Em A há fusão com 'a' feminino ('à seção'); em B há locução adverbial feminina de hora ('às 8 horas'); em D há fusão com o pronome demonstrativo 'aquela' ('àquela')."
-    },
-    {
-      "id": 17,
-      "bloco": "BLOCO I",
-      "materia": "Língua Portuguesa (Tópico 13)",
-      "enunciado": "Assinale a alternativa em que a pontuação está empregada corretamente:",
-      "alternativas": [
-        "A) Os servidores da unidade, entregaram os processos no prazo.",
-        "B) Caro colega, revise os dados antes de assinar.",
-        "C) O juiz deferiu, o pedido de vista dos autos.",
-        "D) A publicação ocorreu ontem, mas, a intimação saiu hoje."
-      ],
-      "correta": 1,
-      "comentario": "Correta: B. O vocativo ('Caro colega') deve ser separado por vírgula. Em A separa-se indevidamente o sujeito do verbo; em C separa-se o verbo do objeto direto; em D há excesso de vírgulas isolando 'mas'."
+      "comentario": "Correta: B. Pela Lei de De Morgan, nega-se uma conjunção ('E') negando ambas as partes e trocando por 'OU'. A negação de 'Todo A é B' é 'Algum A não é B' (PEA + não), e a negação de 'Algum C é D' é 'Nenhum C é D'."
     }
   ]
 }
