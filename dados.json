@@ -127,7 +127,7 @@
       "correta": 1,
       "comentario": "Correta: B. Pela Lei de De Morgan, nega-se uma conjunção ('E') negando ambas as partes e trocando por 'OU'. A negação de 'Todo A é B' é 'Algum A não é B' (PEA + não), e a negação de 'Algum C é D' é 'Nenhum C é D'."
     }
-  ]{
+  {
       "id": 5,
       "bloco": "BLOCO I",
       "materia": "Língua Portuguesa (Tópico 1)",
